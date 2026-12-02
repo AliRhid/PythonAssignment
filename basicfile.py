@@ -3,6 +3,7 @@ import platform
 print("1. Show system python version")
 print("2. Show system information")
 print("3. Exit the program")
+print()
 while True:
     answer = input("What would you like to do? ")
     if answer == "1":
